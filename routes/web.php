@@ -23,7 +23,7 @@ Route::middleware('auth')->group(function () {
 
 require __DIR__.'/auth.php';
 
-
+//middle ware for the admin
 
 Route::middleware(['auth', 'role:admin'])->group(function (){
 
